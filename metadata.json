@@ -1,0 +1,5 @@
+{
+  "name": "Clock App",
+  "description": "A fully functional clock application (Alarms, World Clock, Stopwatch, Timer) with a hidden, editable 'Admin Notice' feature accessible via a secret trigger. The notice content and view history are stored locally.",
+  "requestFramePermissions": []
+}
